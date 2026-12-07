@@ -1,2 +1,2 @@
 # IES-Cavanilles-SIRL
-Control de versiones en redes: sistemas de telecomunicacion informatica
+VCS (Sistema de Control de Versiones), para documentación y código del curso SIRL.
