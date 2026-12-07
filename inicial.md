@@ -13,8 +13,9 @@
 | **Fecha** | 4 OCT 2026|
 | **Apellidos, Nombre** | HURTADO ROJAS ROGER IGOR|
 | **NIA** | 1343824 |
-| **Email GVA** | roghurroj@alu.gva.es |
-| **Cuenta GitHub** | `@rogeregor1` |
+| **Email** | rogerhurtado2611@gmail.com |
+| **Cuenta GitHub** | `@rogerhurtado` |
+| **Repositorio** | `IES-Cavanilles-SIRL` |
 
 ---
 
